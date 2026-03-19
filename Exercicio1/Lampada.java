@@ -1,3 +1,4 @@
+package Exercicio1;
 /*Crie uma classe Lampada com:
 • Atributo: ligada (boolean) e potencia (int).
 • Métodos: ligar(), desligar() e meiaLuz().
